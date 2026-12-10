@@ -1,0 +1,5 @@
+{
+  "format" : 1,
+  "manifeste" : "{\n  \"archive\" : \"Pauses-1.2.8-11.zip\",\n  \"construction\" : 11,\n  \"date\" : \"2026-12-10\",\n  \"identifiant\" : \"fr.flaviegrout.pauses\",\n  \"macos\" : \"14.0\",\n  \"notes\" : \"Le jour où Pauses est installé, la fenêtre « Bonjour » vient une fois, dix secondes après la fin de l’accueil (ou après la fermeture des préférences) : tu peux y noter tout de suite un rendez-vous.\",\n  \"sha256\" : \"0666a441d3d6c73ef1de20b49eb9eaf39c8d35585ec0bc177b8d7dc1ae625925\",\n  \"taille\" : 3436972,\n  \"version\" : \"1.2.8\"\n}",
+  "signature" : "4m2WA8hMkS9P2dQ27GlEJ/wz2/vDabRdQ61HVTWD2Nz5AxPkaELITQ2SD/Pkv2pK7gqkIwjxO6VG8KXi8nTiDw=="
+}
