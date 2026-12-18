@@ -1,0 +1,5 @@
+{
+  "format" : 1,
+  "manifeste" : "{\n  \"archive\" : \"Pauses-1.7.0-16.zip\",\n  \"construction\" : 16,\n  \"date\" : \"2026-12-18\",\n  \"identifiant\" : \"fr.flaviegrout.pauses\",\n  \"macos\" : \"14.0\",\n  \"notes\" : \"Tes rappels peuvent maintenant revenir une semaine sur deux, chaque mois (le 5, ou le premier lundi par exemple) ou chaque année. Choisis sous « Quels jours », dans « Mes rappels ».\\nQuand tu indiques l'heure de fin de ta journée, les pauses s'arrêtent à cette heure-là, sur le Mac comme sur l'iPhone. Tes rappels et tes médicaments, eux, viennent toujours.\\nL'heure de fin s'écrit aussi au clavier, sans passer par les flèches.\",\n  \"sha256\" : \"004bb04fca0da8424372e43d0456207e83bc453cc8ca7f55f4d983e31a9b0ef6\",\n  \"taille\" : 4212993,\n  \"version\" : \"1.7.0\"\n}",
+  "signature" : "q/4uLlZny341/hAk36gjXvFu+5KL6KfK9eMesdc806thGXoeN7ZqgYgOWG1W6wcDoy2hZxFpga83CHtj2XCWCQ=="
+}
